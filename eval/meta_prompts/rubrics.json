@@ -1,0 +1,32 @@
+{
+  "contract_review": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "clause_extraction": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "brief_drafting": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "compliance_audit": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "case_research": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "regulatory_filing": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "clawlegal": {
+    "simulation": {
+      "total_days": 14,
+      "iterations_per_day": 10
+    },
+    "economic": {
+      "initial_balance": 10,
+      "token_pricing": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0
+      },
+      "missed_clause_penalty": 50,
+      "wrong_citation_penalty": 100,
+      "billing_rate_range": [
+        75,
+        200
+      ]
+    },
+    "task_types": [
+      "contract_review",
+      "clause_extraction",
+      "brief_drafting",
+      "compliance_audit",
+      "case_research",
+      "regulatory_filing"
+    ]
+  }
+}
